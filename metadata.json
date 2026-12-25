@@ -1,0 +1,11 @@
+{
+  "name": "SonuLucky App",
+  "description": "Mobile-number-only real-time messaging, live updates, music studio, PIN-protected Secret Vault, movies hub, and voice/video calls.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
